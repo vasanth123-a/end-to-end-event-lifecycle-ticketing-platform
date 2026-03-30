@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Events</title>
+<link rel="stylesheet" href="style.css">
+
+<script>
+// check login status
+if(localStorage.getItem("loggedIn") !== "true"){
+    window.location.href = "login.html";
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Available Events</h1>
+
+<div class="nav">
+<a href="index.html">Home</a>
+<a href="#" onclick="logout()">Logout</a>
+</div>
+
+</header>
+
+<section class="events">
+
+<div class="event-box">
+<h3>Music Concert</h3>
+<p>Date: 25 March 2026</p>
+<p>Price: ₹500</p>
+<a href="booking.html" class="btn">Book Now</a>
+</div>
+
+<div class="event-box">
+<h3>Tech Seminar</h3>
+<p>Date: 30 March 2026</p>
+<p>Price: ₹300</p>
+<a href="booking.html" class="btn">Book Now</a>
+</div>
+
+<div class="event-box">
+<h3>Art Workshop</h3>
+<p>Date: 5 April 2026</p>
+<p>Price: ₹400</p>
+<a href="booking.html" class="btn">Book Now</a>
+</div>
+
+</section>
+
+<script>
+function logout(){
+localStorage.removeItem("loggedIn");
+window.location.href="login.html";
+}
+</script>
+
+</body>
+</html>

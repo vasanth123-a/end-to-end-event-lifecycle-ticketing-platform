@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Book Event</title>
+<link rel="stylesheet" href="style.css">
+
+<script>
+
+function addPerson(){
+
+let container = document.getElementById("persons");
+
+let input = document.createElement("input");
+
+input.type = "text";
+input.name = "person[]";
+input.placeholder = "Enter Person Name";
+
+container.appendChild(input);
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Event Booking</h1>
+</header>
+
+<div class="booking-box">
+
+<form action="payment.html">
+
+<label>Main Booking Name</label>
+<input type="text" name="main_name" required>
+
+<label>Number of People</label>
+<input type="number" name="people" required>
+
+<label>Person Names</label>
+
+<div id="persons">
+
+<input type="text" name="person[]" placeholder="Enter Person Name">
+
+</div>
+
+<button type="button" onclick="addPerson()">+ Add Another Person</button>
+
+<br><br>
+
+<label>Payment Method</label>
+
+<select name="payment">
+
+<option>PhonePe</option>
+<option>Google Pay</option>
+<option>Paytm</option>
+<option>Credit Card</option>
+
+</select>
+
+<br><br>
+
+<button type="submit">Proceed to Payment</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

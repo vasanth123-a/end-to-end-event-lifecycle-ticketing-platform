@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>QR Payment</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Scan & Pay</h1>
+</header>
+
+<div class="booking-box">
+
+<h2>Payment via QR Code</h2>
+
+<p>Scan the QR code using PhonePe / Google Pay / Paytm</p>
+
+<img 
+src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=upi://pay?pa=sampleupi@upi&pn=EventTicket&am=500"
+alt="QR Code">
+
+<br><br>
+
+<button onclick="window.print()">Download Ticket</button>
+
+</div>
+
+</body>
+</html>
